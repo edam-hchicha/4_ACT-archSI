@@ -7,6 +7,8 @@ public interface IEmployeService {
     Employe addEmploye(Employe employe);
     List<Employe> retrieveAllEmployes();
     Employe retrieveEmploye(Long id);
+    Employe desaffecterEmploye(Long idEmploye);
+    Employe affecterEmploye(Long idEmploye, Long idAgence);
     Employe updateEmploye(Employe employe);
     void removeEmploye(Long id);
 }
